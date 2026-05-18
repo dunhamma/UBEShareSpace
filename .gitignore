@@ -1,0 +1,31 @@
+# OS files
+Thumbs.db
+.DS_Store
+
+# Local scratch and temp
+tmp/
+temp/
+scratch/
+*.tmp
+*.bak
+
+# Binary game assets should stay in shared storage, not Git
+*.nif
+*.tri
+*.hkx
+*.dds
+*.tga
+*.bsa
+*.ba2
+*.esp
+*.esm
+*.esl
+
+# Local archives and exports
+*.7z
+*.zip
+*.rar
+
+# Editor noise
+.vscode/
+.idea/

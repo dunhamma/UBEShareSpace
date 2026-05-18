@@ -1,0 +1,3 @@
+asset_id,source_mod,source_mesh_path,drive_output_path,claimed_by,status,last_updated,qa_by,notes
+femalebody_1,Vanilla,meshes/actors/character/character assets/femalebody_1.nif,meshes/actors/character/character assets/femalebody_1.nif,,unclaimed,2026-05-18,,
+example_armor_mesh,ExampleMod,meshes/armor/example/examplearmor_1.nif,meshes/armor/example/examplearmor_1.nif,,unclaimed,2026-05-18,,Replace this sample row with real project data
